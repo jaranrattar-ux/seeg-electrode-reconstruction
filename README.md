@@ -136,5 +136,3 @@ For the thesis, verified SEEG contact locations will support anatomical mapping 
 - FieldTrip. [Human intracranial electrophysiology tutorial](https://www.fieldtriptoolbox.org/tutorial/intracranial/human_ecog/).
 - Brainstorm. [Grenoble SEEG tutorial dataset](https://neuroimage.usc.edu/brainstorm/DatasetEpileptogenicity).
 - Hans-Jürgen Huppertz. *Recipes for SPM12 & MAP18* (2026), Chapter 13, pp. 42–48. MAP18 method and example reconstructions in the notebook are credited to this documentation.
-
-This repository is intended for academic project assessment. The code is a research prototype, not a clinically validated localization tool.
